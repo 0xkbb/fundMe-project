@@ -1,0 +1,2 @@
+@chainlink/contracts/src/v0.8/shared/=lib/chainlink-brownie-contracts/contracts/src/v0.8/shared/
+forge-std/=lib/forge-std/src/
